@@ -1,0 +1,31 @@
+{
+  "model_name": "Baseline_ResNet50_TransferLearning",
+  "test_accuracy": 90.43173862310385,
+  "test_loss": 0.2835964993981247,
+  "test_f1_mean": 0.9006712708800312,
+  "per_class_f1": {
+    "glioma": 0.8983451536643026,
+    "meningioma": 0.8198433420365535,
+    "notumor": 0.9517819706498952,
+    "pituitary": 0.9327146171693735
+  },
+  "best_val_accuracy": 90.66511085180863,
+  "num_epochs_trained": 1,
+  "training_history": {
+    "train_loss": [
+      0.49741699186905197
+    ],
+    "train_acc": [
+      81.66583291645823
+    ],
+    "val_loss": [
+      0.2556269884526799
+    ],
+    "val_acc": [
+      90.66511085180863
+    ],
+    "val_f1": [
+      0.9042372285211671
+    ]
+  }
+}

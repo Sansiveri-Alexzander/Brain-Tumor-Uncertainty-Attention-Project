@@ -1,0 +1,18 @@
+# Python specific
+__pycache__/
+*.pyc
+
+# Operating System junk
+.DS_Store
+
+# Data and Model Checkpoints (Crucial for ML)
+# Exclude the downloaded dataset folder
+brain_tumor_organized/
+
+# Exclude the actual large model weight files
+*.pth
+*.pt
+
+# Exclude environment files
+venv/
+.venv/
